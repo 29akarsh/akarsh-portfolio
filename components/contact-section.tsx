@@ -7,15 +7,15 @@ import { Mail, Github, Linkedin, MapPin, Send, ArrowUpRight } from "lucide-react
 const socialLinks = [
   {
     name: "Email",
-    href: "mailto:akarsh@example.com",
+    href: "mailto:akarshmishra87@gmail.com",
     icon: Mail,
-    label: "akarsh@example.com",
+    label: "akarshmishra87@gmail.com",
   },
   {
     name: "GitHub",
-    href: "https://github.com/akarsh",
+    href: "https://github.com/29akarsh",
     icon: Github,
-    label: "github.com/akarsh",
+    label: "github.com/29akarsh",
   },
   {
     name: "LinkedIn",
@@ -77,7 +77,7 @@ export function ContactSection() {
 
                 {/* CTA Button */}
                 <motion.a
-                  href="mailto:akarsh@example.com"
+                  href="mailto:akarshmishra87@gmail.com"
                   initial={{ opacity: 0, y: 20 }}
                   animate={isInView ? { opacity: 1, y: 0 } : {}}
                   transition={{ delay: 0.4 }}
