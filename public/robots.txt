@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: 
+
+Sitemap: https://akarsh-portfolio.vercel.app/sitemap.xml
