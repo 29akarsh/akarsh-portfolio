@@ -42,6 +42,7 @@ export function CursorGlow() {
         damping: 30,
         stiffness: 200,
       }}
+      suppressHydrationWarning
     />
   )
 }

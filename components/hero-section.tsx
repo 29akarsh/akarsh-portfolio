@@ -9,6 +9,7 @@ export function HeroSection() {
     <section
       id="home"
       className="relative min-h-screen flex items-center justify-center pt-20"
+      suppressHydrationWarning
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-20">
         <div className="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
@@ -128,10 +129,11 @@ export function HeroSection() {
               
               {/* Neural network visualization */}
               <div className="absolute inset-8 rounded-full overflow-hidden">
-                <svg
-                  viewBox="0 0 200 200"
-                  className="w-full h-full"
-                >
+              <svg
+                viewBox="0 0 200 200"
+                className="w-full h-full"
+                suppressHydrationWarning
+              >
                   {/* Neural network nodes */}
                   {[...Array(12)].map((_, i) => {
                     const angle = (i * 30 * Math.PI) / 180
